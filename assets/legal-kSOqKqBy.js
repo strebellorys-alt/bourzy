@@ -1,1 +1,0 @@
-const o={controller:"[nom et ville de la personne responsable]",contactEmail:"lorysecom5@gmail.com",updatedAt:"5 décembre 2026",minAge:13,parentalConsentUnder:16,refundDays:14,priceNoticeDays:30},t=e=>e.startsWith("[");export{o as L,t as i};
