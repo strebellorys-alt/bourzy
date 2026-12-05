@@ -1,7 +1,7 @@
 // Bourzy : cache minimal pour ouvrir l'app sans réseau.
 // Pages : réseau d'abord (toujours la dernière version), cache si hors ligne.
 // Fichiers versionnés (assets/, icons/) : cache d'abord.
-const CACHE = 'bourzy-v3';
+const CACHE = 'bourzy-v4';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
